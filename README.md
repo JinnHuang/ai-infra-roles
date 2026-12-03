@@ -10,7 +10,7 @@ Public notes on inference-deployment roles, so engineers can see the technical b
 
 ## 怎么联系 / How to reach me
 
-- 讨论区 / Discussions：见本仓库 Discussions 标签
+- 讨论区 / Discussions：[点这里](https://github.com/JinnHuang/ai-infra-roles/discussions/1)
 - Email：Jinn.Huang@atomic.com.cn
 
 ---
